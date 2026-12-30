@@ -551,7 +551,7 @@ let ujGalaktikaKonyvek = [
     },
     {
         szerzo: 'Jean-Claude Dunyach - Ayerdhal',
-        cim: 'Haldokló csillagok I',
+        cim: 'Haldokló csillagok I.',
         oldalszam: 335,
         kiadasEve: 2010,
         kep: 'ujgalaktika/kep_056.jpg',
@@ -561,7 +561,7 @@ let ujGalaktikaKonyvek = [
     },
     {
         szerzo: 'Jean-Claude Dunyach - Ayerdhal',
-        cim: 'Haldokló csillagok II',
+        cim: 'Haldokló csillagok II.',
         oldalszam: 293,
         kiadasEve: 2010,
         kep: 'ujgalaktika/kep_057.jpg',
@@ -698,6 +698,166 @@ let ujGalaktikaKonyvek = [
         olvasott: false,
         tartalom:
             '„Kis lépés egy embernek, de hatalmas ugrás az emberiségnek.” E szavakkal lépett a Hold felszínére 1969-ben Neil Armstrong. Mintegy száz évvel később, egy újabb nagy ugrásnak köszönhetően immár iparosodott az egész égitest. Bányák és gyárak mindenütt, ám a megtermelt javak nem a telepeseket gazdagítják, minden a Földet illeti meg. Ez azonban természetes, a Hold ugyanis egy ideje gigantikus büntetőtelepként üzemel. Tökéletes börtön, hiszen aki néhány évet eltölt itt, a csekély gravitációhoz való alkalmazkodásnak köszönhetően már nem térhet vissza az anyabolygóra. A „holdlakók” felnövekvő új nemzedékében aztán igény ébred a függetlenségre, arra, hogy a Hold a maga ura lehessen. A Föld kormányainak ez persze nem tetszik, úgy döntenek hát, akár erővel is megőrzik fennhatóságukat. Az elszabadult indulatok elkerülhetetlenül háborúba torkollnak. Mannie, a félkarú komputertechnikus akaratán kívül keveredik bele a politikai játszmákba, amikor a Hold legnagyobb szuperszámítógépe meghibásodik. A hiba azonban egyáltalán nem az, aminek látszik: HOLMES IV egyszerűen öntudatra ébredt, és úgy döntött, kiveszi részét az emberek függetlenségi háborújából. Az SF első Nagymestere ezzel a Hugo-díjas regényével írta bele magát kitörölhetetlenül az irodalomtörténetbe. A Hold börtönébent három ízben szavazták az olvasók minden idők tíz legfontosabb SF-műve közé.',
+    },
+    {
+        szerzo: 'Harry Harrison',
+        cim: 'Fagyos Éden',
+        oldalszam: 464,
+        kiadasEve: 2010,
+        kep: 'ujgalaktika/kep_071.jpg',
+        olvasott: false,
+        tartalom:
+            'Éden párhuzamos valóságában javában folyik a harc a Földért két civilizáció között, melyek egyaránt maguknak akarják a hatalmat. A yilané dinoszauruszai nemcsak hogy nem haltak ki, de egy értelmes fajuk a biotechnológia tudományának segítségével meghódította a bolygó nagy részét. Riválisaik, az emberek nem rendelkeznek olyan fejlett technikával, mint ők, de szívósságban méltó versenytársak, és most még a természet is az ő oldalukra állt: jégkorszak közeledik, amit talán csak a melegvérűek élhetnek túl. A harc minden eddiginél kiélezettebb lesz, és két ellenfél, az ember Kerrick, valamint a yilané Vainté számára egyenesen személyes üggyé válik. Felülkerekedhet-e bármelyikük a másikon, vagy mindkét fajból csupán megkövült csontok maradnak meg az utókor számára? Az SF Nagymestere csak Frank Herbert Dűnéjéhez mérhető Éden-trilógiájának második kötetében bolygónk egy elképzelt arcát mutatja meg olyan hitelesen és olyan aprólékos kidolgozottsággal, hogy el sem hinnénk, valójában nem így alakult a történelem. „Nagy regény, minden értelemben. A mesterségbeli tudás diadala.” - Washington Post Book World',
+    },
+    {
+        szerzo: 'Arkagyij Natanovics Sztrugackij - Borisz Natanovics Sztrugackij',
+        cim: 'Menekülési kísérlet',
+        oldalszam: 264,
+        kiadasEve: 2010,
+        kep: 'ujgalaktika/kep_072.jpg',
+        olvasott: false,
+        tartalom:
+            'Két történet, két kísérlet a menekülésre egy halálos veszedelem elől. Az első színhelye a Szivárvány bolygó, amelyen tudósok kutatják a null-transzport titkát. Az utazásnak és a teherszállításnak ez a forradalmian új, instant módja jelentheti a kulcsot az egész galaxis meghódításához, ám az eljárás mellékhatásai egyelőre katasztrofálisak. Nem véletlen, hogy a tudóscsoport egy isten háta mögötti, lakatlan bolygót választott a kísérletek színhelyéül. Legutóbbi próbálkozásuk azonban olyan hatalmas energiákat szabadított el, amelyek akár az egész felszínről eltörölhetnek minden életet… és az evakuálásra sem elég idő, sem elegendő eszköz nincsen. A második történet idejére már az utazás mindennapos módjává vált a null-T, és fiatalok járják a kozmoszt, egyre újabb lakott világokat fedezve föl. Két ilyen felderítőt egy titokzatos harmadik férfi elvezet egy ismeretlen bolygóra, amelyet emberhez hasonló lények laknak egyfajta kora-feudális társadalmi berendezkedésben. A világ primitív technikai szintjéből csak egyvalami lóg ki: egy különös autósztráda-szerűség két hatalmas kráter között. Ezen a sztrádán anakronisztikusan modern járművek haladnak megállíthatatlanul, eltéríthetetlenül. A megmagyarázhatatlan, fejlett technika nem hagyja érintetlenül a bolygó társadalmát, és a földi látogatók riadtan ébrednek rá, hogy e távoli világban történelmük egyik legsötétebb időszaka készül megismételni önmagát. Az SF két Európa-díjas nagymesterének magyarul először olvasható kisregényei az akciódús történet mellett szellemi izgalmakkal is szolgálnak, az értelem evolúciójának titkát keresve, a kitörés lehetséges pontját az emberi gyarlóság örök körforgásából.',
+    },
+    {
+        szerzo: 'Arthur Charles Clarke',
+        cim: 'Szigetek az égben',
+        oldalszam: 206,
+        kiadasEve: 2010,
+        kep: 'ujgalaktika/kep_073.jpg',
+        olvasott: false,
+        tartalom:
+            'A fiatal Roy Malcolm egy televíziós vetélkedőn a világ legkáprázatosabb fődíját nyeri el: látogatást tehet az egyik, Föld körül keringő űrállomáson, és bepillantást nyerhet az ott szolgálatot teljesítő legénység életébe, munkájába. Roy megtapasztalhatja a súlytalanság csodáját, a szkafanderes űrséták lélegzetelállító izgalmát, a bolygónk légkörén kívül töltött mindennapok veszélyeit, sőt még egy filmforgatáson is részt vehet. Azt azonban nem is sejti, hogy e rendkívüli környezetben még rendkívülibb kalandok várnak rá, és mire látogatása véget ér, tapasztalt „űr-rókaként” tér majd haza a Földre. Az SF Hugo- és Nebula-díjas nagymesterének e korai regénye az olvasók ifjabb korosztályát szólítja meg. Nyaktörő iramú, izgalmas eseményekben bővelkedő története hiteles tudományos adatokra és elméletekre építkezik, és tartalmazza Clarke azóta híressé vált teóriáját is a geostacionárius pályára állított távközlési állomásokról. Kihagyhatatlan alapmű a fantasztikus irodalom szerelmesei számára, de azoknak is ideális, akik csak most kezdik az ismerkedést az SF csodálatos világával.',
+    },
+    {
+        szerzo: 'Lovas Lajos',
+        cim: 'N',
+        oldalszam: 206,
+        kiadasEve: 2010,
+        kep: 'ujgalaktika/kep_074.jpg',
+        olvasott: false,
+        tartalom:
+            'Fehérvár Nándor elveszett ember. Egy nap emlékek nélkül ébred, családtagjairól pedig, akiket e sorscsapás után egyedüli biztos fogódzóinak hitt, kiderül, csak gépek. Vajon hol van? Miért nem tud semmit a világról? Mi lenne a célja életének? Teljes elkeseredését csupán az csökkenti valamelyest, hogy házában talál egy szekrényt tele pénzzel, így nyugodt lélekkel elindulhat megvalósítani önmagát… vagy legalábbis amiről úgy hiszi, önmaga. És ami a mérleg serpenyőjét még pozitív irányba lendíti, körülötte hirtelen nyüzsögni kezdenek a Nők. Igen, így, nagybetűvel. A vagyon és az élvezetek hajhászása mind vadabb kalandokba sodorja hősünket kis hazánk határain belül és kívül, míg rá nem ébred az igazságra magával kapcsolatban. Persze hogy rendbe hozhatja-e még a dolgokat, arra nem létezik előregyártott válasz. A Zsoldos Péter-díjas szerző vérbő, humoros kalandregénye üdítő színfolt a hazai irodalom palettáján, visszacsempészi a nyár hangulatát a hűvösebb napokba is.',
+    },
+    {
+        szerzo: 'Arthur Charles Clarke',
+        cim: 'A Mars titka',
+        oldalszam: 228,
+        kiadasEve: 2011,
+        kep: 'ujgalaktika/kep_075.jpg',
+        olvasott: false,
+        tartalom:
+            'Az emberiség túljutott az űr meghódításának első korszakán, a Föld körül keringő orbitális állomásokról továbblépett a Naprendszer szomszédos égitestjeire. Martin Gibson, a sikeres SF-író a Marsra utazik, hogy beszámoljon az ottani kolónia életéről. Megérkezve azonban egyre több furcsasággal szembesül. A telep vezetői, akik eredetileg a hírverés által minél több embernek akartak kedvet csinálni az áttelepüléshez, most titkolózni látszanak. Sem a bolygó, sem az ott élők nem egészen olyanok, amilyennek az író várta őket. Lehet, hogy a Mars korántsem annyira lakatlan, mint korábban hitték? És vajon miért nyilvánították hirtelenjében karanténná Phobos nevű holdját? Az SF világszerte legismertebb nagymestere kicsit saját magát, álmait és vágyait írta bele ebbe a korai regényébe, amely döbbenetesen előlegezi meg későbbi munkásságának legmaradandóbb ötleteit, motívumait.',
+    },
+    {
+        szerzo: 'Neal Stephenson',
+        cim: 'Gyémántkor I.',
+        oldalszam: 296,
+        kiadasEve: 2011,
+        kep: 'ujgalaktika/kep_076.jpg',
+        olvasott: false,
+        tartalom:
+            'Száz évvel később járunk, egy olyan világban, melyet a nanotechnológia gyökeresen átalakított. Automaták állítanak elő mindent az élelemtől a ruházatig, az újságok okospapíron megjelenített, személyre szabott hírforrások, a városok saját immunvédelemmel rendelkeznek, és a mesterséges gyémánt az egyik legolcsóbb és legtartósabb építőanyag. Az emberek ugyanakkor a múltat idéző, szigorú kasztrendszerben élnek, vallásuk, politikai hovatartozásuk, kulturális preferenciáik és természetesen vagyoni helyzetük alapján tagozódva. Nell a legalacsonyabb rendű munkásosztályba született, ahonnan a fennálló társadalmi rend szerint nincs kiút. A kislány kilátástalan élete azonban egy csapásra megváltozik, amikor négyéves korában kezébe kerül egy arisztokrata gyermekeknek szánt tankönyv. Ennek leckéi felnyitják szemét környezete csodáira és megértetik vele, hogy csak úgy viheti valamire, ha sorsának alakítását saját kezébe veszi. Az amerikai szerző regényét méltatói neoviktoriánus poszt-kiberpunk műként jellemezték. A megjelenését követő évben elnyerte a Hugót és a Locus magazin közönségdíját is, finalistája volt továbbá a Nebula-, a John W. Campbell- és az Arthur C. Clarke-díjaknak. Az író szándéka szerint önálló regény, mégis amolyan távoli folytatásaként értelmezhető a korábban magyarul már megjelent Snow Crashnek, megoldást kínál annak néhány nyitva hagyott kérdésére.',
+    },
+    {
+        szerzo: 'Neal Stephenson',
+        cim: 'Gyémántkor II.',
+        oldalszam: 288,
+        kiadasEve: 2011,
+        kep: 'ujgalaktika/kep_077.jpg',
+        olvasott: false,
+        tartalom:
+            'Száz évvel később járunk, egy olyan világban, melyet a nanotechnológia gyökeresen átalakított. Automaták állítanak elő mindent az élelemtől a ruházatig, az újságok okospapíron megjelenített, személyre szabott hírforrások, a városok saját immunvédelemmel rendelkeznek, és a mesterséges gyémánt az egyik legolcsóbb és legtartósabb építőanyag. Az emberek ugyanakkor a múltat idéző, szigorú kasztrendszerben élnek, vallásuk, politikai hovatartozásuk, kulturális preferenciáik és természetesen vagyoni helyzetük alapján tagozódva. Nell a legalacsonyabb rendű munkásosztályba született, ahonnan a fennálló társadalmi rend szerint nincs kiút. A kislány kilátástalan élete azonban egy csapásra megváltozik, amikor négyéves korában kezébe kerül egy arisztokrata gyermekeknek szánt tankönyv. Ennek leckéi felnyitják szemét környezete csodáira és megértetik vele, hogy csak úgy viheti valamire, ha sorsának alakítását saját kezébe veszi. Az amerikai szerző regényét méltatói neoviktoriánus poszt-kiberpunk műként jellemezték. A megjelenését követő évben elnyerte a Hugót és a Locus magazin közönségdíját is, finalistája volt továbbá a Nebula-, a John W. Campbell- és az Arthur C. Clarke-díjaknak. Az író szándéka szerint önálló regény, mégis amolyan távoli folytatásaként értelmezhető a korábban magyarul már megjelent Snow Crashnek, megoldást kínál annak néhány nyitva hagyott kérdésére.',
+    },
+    {
+        szerzo: 'Arkagyij Natanovics Sztrugackij - Borisz Natanovics Sztrugackij',
+        cim: 'Válaszd az életet',
+        oldalszam: 236,
+        kiadasEve: 2011,
+        kep: 'ujgalaktika/kep_078.jpg',
+        olvasott: false,
+        tartalom:
+            'Tojvo Glumov, a KONBIZ (Kontroll Bizottság) egyik munkatársa elhatározza, hogy fényt derít közvetlen főnöke és régi munkatársa néhány gyanús és homályos cselekedetére. Glumov feltételezése szerint Makszim Kammerernek és még jó néhány, a Csodabogarak Inzézetében dolgozó kutatónak esetleg titkos kapcsolata lehet a Vándorokkal, ezekkel az idegen és a földiekre veszélyt jelentő lényekkel, ugyanis számos olyan rejtélyes jelenség szaporodott el a Földön (például a Pingvin-szindróma vagy a fukamizáció elleni tömeges tiltakozás), mely csakis a külső beavatkozó számára kedvezhet. Legalábbis a látszat ezt mutatja. Kammerer azonban megszólal, és magyarázatot ad, mely fényt derít Glumov sötétben tapogatózására.',
+    },
+    {
+        szerzo: 'Diana Wynne Jones',
+        cim: 'A trónörökös',
+        oldalszam: 386,
+        kiadasEve: 2011,
+        kep: 'ujgalaktika/kep_079.jpg',
+        olvasott: false,
+        tartalom:
+            'Az önmagába visszatérően végtelen multiverzum világai között, attól függően, hol helyezkednek el, vannak varázsosabbak (defelé) és varázstalanabbak (nefelé). A mágusok feladata, hogy valamennyit lehetőleg defelé irányba tereljék. Egyes világokon nyíltan tevékenykedhetnek, másokon csak titokban. Az, amit mi Földként ismerünk, az utóbbi kategóriába tartozik. Rupertnek, a zöldfülű mágusnak - aki mellesleg, polgári foglalkozását tekintve programozó, tehát kötetlen munkaidőben dolgozik a mi világunkban - hirtelen két sürgős munka szakad a nyakába. Egyrészt, mivel idős mentora meghal, neki kell megtalálni az utódját. Igaz, kap egy listát a lehetséges jelöltekről, de egyiknek sem sikerül a nyomára bukkannia, mintha menekülnének előle. Másrészt, mivel valaki egy elegáns mozdulattal a levegőbe röpítette a multiverzum középpontjában található Koryfón Birodalom teljes uralkodócsaládját, a túlélő vezetőség a fiatal varázslót kéri fel arra, hogy legalább egyet kerítsen elő a rejtett helyen nevelkedő trónörökösök közül, mielőtt még kitörne az anarchia az elcsászártalanodott világokon - ami pedig az egész multiverzumra hatással lenne. Rupert minden tőle telhetőt megtesz a trónutódlás ügyében, kevés sikerrel. Közben a mágusjelöltek utáni szaladgálást is elunja, és inkább megpróbálja őket egy helyre vonzani, ennek érdekében eltéríti a sorsvonalaikat. A kiválasztott hely olyan, ahol a varázslat nem kelt feltűnést: egy SF-fantasy találkozó helyszíne. A Hotel Babilon ugyanakkor az energiavonalak csomópontjában áll, és ha ott valaki babrál az erőkkel, annak komoly következményei lehetnek. Persze merénylők is megjelennek, és minden lehető módon megnehezítik Rupert munkáját. Végül elkerülhetetlenné válik az összecsapás a jók és a gonoszok között. A World Fantasy-életműdíjas Diana Wynne Jones, akit hazánkban leginkább A vándorló palota című regényének animeváltozata alapján ismerhetnek, a fantasy zsáner avatott ismerője. Nem véletlen tehát, hogy újabb sorozatának nyitókötetében kacagtató görbe tükröt állít mind az írótársak, mind az olvasók elé.',
+    },
+    {
+        szerzo: 'Robert James Sawyer',
+        cim: 'Lélekhullám',
+        oldalszam: 364,
+        kiadasEve: 2011,
+        kep: 'ujgalaktika/kep_080.jpg',
+        olvasott: false,
+        tartalom:
+            'Peter Hobson egy fiatalkori trauma hatására megszállottan dolgozik egy olyan berendezésen, amelynek segítségével egyértelműen megállapítható az ember halálának pontos pillanata. Kísérletei során sikerül megfigyelnie, hogy a biológiai élet véget értével az agyból alig érzékelhető elektromos energia távozik. Ezt elnevezi „lélekhullám”-nak, és kutatásai új célpontjaként a halál utáni élet lehetősége felé fordul. Legjobb barátjával, a számítástechnikai zsenivel közösen szimulált komputeres másolatot készítenek Peter tudatáról, majd kis módosításokkal három példányban lemásolják. Az újabb kísérletekkel azt próbálja bizonyítani, hogy az ember lényének létezik egy halhatatlan része, mely a testtől függetlenül képes örökké élni. A három szimulált tudat azonban csakhamar megtalálja a kiutat a zárt, szigorúan ellenőrzött számítógépes környezetből, és birtokba veszi az internetet. Nem sokkal később pedig szaporodni kezdenek a titokzatos halálesetek. Vajon kideríthető-e, melyik tudatmásolat felelős a történtekért, de ami még fontosabb, visszazárható-e az elszabadult, halhatatlan szellem a palackba? Robert J. Sawyer Nebula-díjas regénye komoly tudomány- és vallásfilozófiai kérdésekre keresi a választ, de emellett egy pillanatra sem felejt el izgalmas kriminek maradni.',
+    },
+    {
+        szerzo: 'Tim Powers',
+        cim: 'Ismeretlen vizeken',
+        oldalszam: 398,
+        kiadasEve: 2011,
+        kep: 'ujgalaktika/kep_081.jpg',
+        olvasott: false,
+        tartalom:
+            'John Chandagnac bábjátékos, aki azért tartott Jamaicába, hogy bosszút álljon az apai örökségét elorzó bácsikáján, kalózok fogságába esik, és ott választhat: vagy beáll a martalócok közé, vagy halálnak halálával hal. Mivel megvan a magához való esze, megragadja a kínálkozó lehetőséget, és hamarosan Jack Shandyként próbálja állni a sarat kardpárbajokban, tengeri csatákban és vudu-varázslatok közepette a trópusi szigetvilág legsötétebb zugaiban. Ám most újabb kihívással kell szembenéznie, mert a legendás Feketeszakáll toborozni kezd a legkönyörtelenebb kalózok közt, legyenek azok élők vagy akár élő halottak, hogy hétpróbás legénységével útnak indulhasson egy másik legenda nyomában: az Örök Ifjúság Forrása után kutatva. Jack Shandynek minden jártasságára szüksége lesz a kardvívásban, a varázslásban, sőt még a bábozásban is, ha meg akarja szabadítani saját magát és szíve szerelmét a démoni Feketeszakáll karmaiból. A többszörös World Fantasy- és Philip K. Dick-díjas szerző, akinek Anubisz kapui című regényével már találkozhattak a magyar olvasók, ezúttal egzotikus és mágikus tengeri kalandokat kínál, mely olyannyira filmre kívánkozik, hogy végül is ez a szolgált a negyedik Karib-tenger kalózai-mozi alapjául.',
+    },
+    {
+        szerzo: 'Jack McDevitt',
+        cim: 'Az Ördög Szeme',
+        oldalszam: 420,
+        kiadasEve: 2011,
+        kep: 'ujgalaktika/kep_082.jpg',
+        olvasott: false,
+        tartalom:
+            '„Irgalmas Isten, mindnyájan halottak…” Ezt az üzenetet kapja Alex Benedict régiségkereskedő és nyomozó az ünnepelt horrorszerzőtől, Vicki Greene-től. Valamint egy jókora összegű átutalást. Amikor aztán Benedict és társa, a remek pilótanő Chase Kolpath a rejtélyes üzenet nyomában ellátogatnak a legtávolabbi, emberek lakta világra, magyarázatok helyett csak még több kérdés fogadja őket. Miért vetette alá magát Vicki Greene teljes emlékezettörlésnek, eldobva magától múltját és karrierjét? Vajon mire bukkanhatott a következő regényéhez végzett kutatómunka közben? Mi az a szörnyűség, amivel még egy horroríró sem képes együtt élni? A távoli bolygón egy halványkék csillag, az Ördög Szeme kísérteties, éjszakai derengésében a nyomozópárosnak talán nem is csak e világi ellenfelekkel kell megküzdenie, és azon már meg sem lepődnek, hogy erőfeszítéseiktől ismét egész civilizációk sorsa függhet.A Nebula-díjas Alex Benedict-ciklus újabb kötete kalandok valóságos forgószelével ragadja el az olvasót a világegyetem legeldugottabb zugaiba, ahol a jelentéktelennek tűnő személyes ügyek is beláthatatlan, egész népek jövőjére kiható következményekkel járhatnak.',
+    },
+    {
+        szerzo: 'Szergej Vasziljevics Lukjanyenko',
+        cim: 'Világok őre',
+        oldalszam: 366,
+        kiadasEve: 2011,
+        kep: 'ujgalaktika/kep_083.jpg',
+        olvasott: false,
+        tartalom:
+            'Kirill, a teljesen átlagos, hétköznapi moszkvai fiatalember egy nap arra ér haza, hogy lakásában egy idegen nő lakik, aki ráadásul okmányokkal tudja igazolni, hogy már három éve övé a lakás. Az értetlen férfit végül rendőrök vezetik el. Munkahelyén azt állítják, a nevét sem hallották soha. Az összes hivatalban csak az idegen nő neve szerepel minden iraton. Kirillt a barátai, ismerősei egyik napról a másikra elfelejtik, mintha sosem látták volna. A személyi igazolványa is megsemmisül. Mikor végleg kilátástalanná válik a helyzete, egy ismeretlen felhívja a mobilján, és új munkát ajánl neki, amolyan vámtisztviselői feladatot - egy más világokba vezető átjárónál. Kollégái, a „funkcionálisok” rendkívüli képességekkel rendelkeznek: szinte legyőzhetetlenek, sebeik villámgyorsan begyógyulnak, a betegségek elkerülik őket, lényegében csaknem halhatatlanok. Az egyedüli bökkenő: nem távolodhatnak el néhány kilométernél messzebbre állomáshelyüktől. És hogy mik ezek a más világok? Egy nagyszabású kísérlet részei, amelyben az embereknek a laboratóriumi fehéregerek szerepét szánták. Vajon szembeszállhat-e egyetlen ember egy ekkora tervvel? Van-e esélye megmenteni az emberiséget - vagy akár csak saját magát? Az Őrség- és az Ugrás-könyvek Európa-díjas szerzőjének újabb regénye sem okoz csalódást rajongói egyre növekvő táborának, hiszen ismét megkapó közvetlenséggel mesél egy emberfeletti körülményekkel szembesülő kisember hőssé válásáról.',
+    },
+    {
+        szerzo: 'Arthur Charles Clarke - Stephen Baxter',
+        cim: 'Régmúlt napok fénye',
+        oldalszam: 400,
+        kiadasEve: 2011,
+        kep: 'ujgalaktika/kep_084.jpg',
+        olvasott: false,
+        tartalom:
+            'Mi lenne, ha a világon minden esemény visszanézhetővé válna? Hozzáférhetővé válna az az információ, hogy ki gázolt cserbenhagyásosan az előző héten, éppúgy, mint az, hogy mi történt meg valójában a bibliai események közül. Amikor a féregjárat-technológián alapuló időlencse találmánya nyilvánosságra kerül, mind szélesebb igény mutatkozik a használatára. Házastársi viták kibogozására, bűnesetek felderítésére vagy akár puszta nosztalgiázás céljaira is igénybe venné a Föld szinte teljes népessége. De vajon az emberek kezébe adható-e egy ilyen kényes eszköz, amely fenekestül fordíthatja föl nemcsak mindennapi életünket, de egész történelemszemléletünket is? A két díjnyertes SF-szerző közös műve egszerre kalandos és filozofikus történet az információ szabadságáról és az igazság szubjektivitásáról.',
+    },
+    {
+        szerzo: 'Arkagyij Natanovics Sztrugackij - Borisz Natanovics Sztrugackij',
+        cim: 'Nyugtalanság',
+        oldalszam: 356,
+        kiadasEve: 2011,
+        kep: 'ujgalaktika/kep_085.jpg',
+        olvasott: false,
+        tartalom:
+            'A Pandora bolygó teljes egészében dzsungellel borított kontinensén csak egyetlen hely emelkedik a fák koronája fölé: egy magányos sziklaszirt, amelyen a földiek kutatóállomása fölépült. Leonyid Gorbovszkij is a bázis dolgozója, de míg társai szívesebben foglalkoznak az egzotikus vadászkalandokra vágyó turistákkal, ő megszállottan tanulmányozza az erdőt és annak emberi elmével szinte felfoghatatlan élővilágát, mert úgy érzi, valami készül odalent, valami véget fog vetni a bolygó látszólag méltóságteljes nyugalmának. Korábban több embernek is nyoma veszett a rengetegben, és noha a hivatalos álláspont szerint halottnak nyilvánították őket, van, aki még reménykedik visszatértükben. A felderítők időnként meg-megpillantanak humanoidokat a fák között, de hogy ezek vajon az eltűntek, vagy valami helyi civilizáció képviselői, mindeddig nem sikerült kideríteni. A Sztrugackij fivérek kisregénye eredeti formájában évtizedekig nem jelenhetett meg, csupán újraírt változatban. Kötetünk mindkét változatot tartalmazza, ami érdekes lehetőséget ad az összevetésre. További kuriózum, hogy az eredeti mű számos hasonlóságot mutat James Cameron Avatarjával, bár ebben nem a kapzsi emberiség csap össze egy természeti világgal, hanem mi csupán szemlélői vagyunk az idegen ökoszisztéma belső konfliktusának.',
+    },
+    {
+        szerzo: 'Robert Charles Wilson',
+        cim: 'Örvény',
+        oldalszam: 280,
+        kiadasEve: 2011,
+        kep: 'ujgalaktika/kep_086.jpg',
+        olvasott: false,
+        tartalom:
+            'Évtizedekkel a Pörgés kezdete után járunk, és a Földet még mindig a Feltételezettek titokzatos civilizációja óvja a jelenség pusztító hatásaitól. Persze az emberiség attól még szorgosan pusztítja magát és környezetét. Dr. Sandra Cole pszichiáter keze alá egy érdekes fiú kerül, Orrin Mather, aki jegyzetfüzeteibe vég nélküli fantasztikus történetet ír egy bizonyos Török Findleyről, akit a Feltételezettek tízezer évnyire ragadtak előre az időben. Ebben a távoli világban az emberiség már bolygók egész láncolatán él, melyeket Átjárók kötnek össze egymással - egyedül a haldokló Földre nem juthat el senki, mert azt karanténná nyilvánították. Törököt és fiatal barátját, Isaac Dvalit egy fanatikus közösség fogadja be, akik mégiscsak el akarnak jutni az anyabolygóra, mert egy prófécia szerint ott végre szemtől szembe találkozhatnak a Feltételezettekkel. Dr. Cole a kézirat olvasása közben egyre több apró jelre figyel fel, melyek arra utalnak, hogy Orrin történetének köze lehet a valósághoz. Sőt a valóság egynémely tragikus eseményeihez…',
     },
 ];
 
