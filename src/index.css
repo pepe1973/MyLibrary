@@ -1,0 +1,12 @@
+:root {
+    --system: system-ui, sans-serif;
+    --feher: whitesmoke;
+    --kek: rgb(0, 0, 128);
+    --zold: rgb(0, 99, 61);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}

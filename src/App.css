@@ -1,0 +1,12 @@
+.tarto {
+    display: flex;
+    flex-direction: row;
+    font-family: var(--system);
+}
+
+.jobboldal {
+    height: 100vh;
+    margin-left: 200px;
+    padding: 1em;
+    width: calc(100vw - 200px);
+}

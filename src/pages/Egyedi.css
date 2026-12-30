@@ -1,0 +1,50 @@
+.egyeditarto {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    margin-top: 1em;
+
+    h3 {
+        font-size: 1.5em;
+        height: 1em;
+    }
+
+    h4 {
+        font-size: 1.2em;
+        font-weight: normal;
+        height: 2em;
+    }
+
+    .keptarto {
+        height: 450px;
+        width: 300px;
+        position: relative;
+
+        .badge {
+            position: absolute;
+            height: 50px;
+            left: 315px;
+            top: 0px;
+            width: 50px;
+        }
+
+        img {
+            height: 100%;
+            object-fit: fill;
+            width: 100%;
+        }
+    }
+
+    .kiemel {
+        font-weight: bold;
+    }
+
+    button {
+        background-color: var(--zold);
+        border: none;
+        border-radius: 5px;
+        color: var(--feher);
+        padding: 8px;
+        width: 100px;
+    }
+}

@@ -1,0 +1,17 @@
+.szurok {
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+
+    input {
+        font-size: 1em;
+    }
+}
+
+.konyvek {
+    display: grid;
+    gap: 1em;
+    grid-template-columns: repeat(8, 1fr);
+    padding-bottom: 1em;
+    width: 100%;
+}

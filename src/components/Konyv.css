@@ -1,0 +1,60 @@
+.konyvtarto {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    margin-top: 1em;
+    width: 150px;
+
+    h3 {
+        font-size: 1em;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    h4 {
+        font-size: 1em;
+        font-weight: normal;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .zsaner {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .keptarto {
+        height: 150px;
+        width: 100px;
+        position: relative;
+
+        .badge {
+            position: absolute;
+            height: 30px;
+            left: 105px;
+            top: 0px;
+            width: 30px;
+        }
+
+        img {
+            height: 100%;
+            object-fit: fill;
+            width: 100%;
+        }
+    }
+
+    .kiemel {
+        font-weight: bold;
+    }
+
+    button {
+        background-color: var(--zold);
+        border: none;
+        border-radius: 5px;
+        color: var(--feher);
+        padding: 8px;
+    }
+}

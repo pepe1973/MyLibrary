@@ -1,0 +1,13 @@
+.home-kontener {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+
+    ol {
+        list-style-position: inside;
+
+        li {
+            margin-bottom: 1em;
+        }
+    }
+}
