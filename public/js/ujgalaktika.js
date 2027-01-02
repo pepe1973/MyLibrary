@@ -1229,6 +1229,286 @@ let ujGalaktikaKonyvek = [
         tartalom:
             'Kétszáz évvel ezelőtt a Naprendszer első felfedezői óriási szobrot találtak a Szaturnusz egyik holdján. Az egyértelműen idegen eredetű emlékmű azonban csupán vad elméleteket szült, a földönkívüliek más nyomára nem bukkant rá senki. Most viszont, hogy valósággá vált a csillagközi utazás, a környező bolygórendszerekben is egymás után kerülnek elő hasonló építmények, szobrok. Vajon minek állítottak emléket a nyom nélkül eltűnt idegenek? Talán üzenni akartak a kései megtalálóknak? Ebbe a rejtélybe csöppen bele a fiatal pilótanő, Priscilla Hutchins, hogy aztán egy régészcsapattal olyan felfedezőútra induljon, amely az emberiség egész jövőjét megváltoztathatja - amennyiben lesz neki. Jack McDevitt, az Alex Benedict-regények Nebula-díjas szerzője új sorozatba fog. Ezúttal háttérbe szorulnak a krimielemek, hogy az olvasót egy vérbeli hard-SF kaland ragadja magával képzeletének határain is túlra.',
     },
+    {
+        szerzo: 'Robert Charles Wilson',
+        cim: 'Misztérium',
+        oldalszam: 296,
+        kiadasEve: 2014,
+        kep: 'ujgalaktika/kep_124.jpg',
+        olvasott: false,
+        tartalom:
+            'Törökországi ásatások során különleges leletre bukkan egy amerikai régészcsapat: leginkább kődarabra hasonlít, de radioaktív sugárzást bocsát ki, és a fizikai paraméterei meghatározhatatlanok. Az USA kormánya azonnal benyújtja igényét a leletre, s egy michigani kisváros, Two Rivers közelében épült kutatólaborban kezdik el tanulmányozni. Az első tesztek lefuttatása során azonban végzetes hiba csúszik a számításokba, és egy hatalmas robbanás egyszerűen kiszakítja a várost a földi téridőből, egy párhuzamos univerzumba röpítve azt át mindenestül. Az új környezet hiába hasonlít megtévesztően egykori otthonukhoz, az idegen világba vetődött emberek a kapcsolatfelvételi kísérletek keserű kudarcai nyomán kénytelenek szembesülni azzal, hogy kis közösségük sem technikai színvonalát, sem társadalmi berendezkedését tekintve nem kompatibilis ennek a Földnek az elvárásaival.',
+    },
+    {
+        szerzo: 'Valerio Evangelisti',
+        cim: 'Örökké élj, inkvizítor!',
+        oldalszam: 240,
+        kiadasEve: 2014,
+        kep: 'ujgalaktika/kep_125.jpg',
+        olvasott: false,
+        tartalom:
+            'Nicolas Eymerich, Aragónia főinkvizítora 1365-ben száműzetését tölti Avignonban, V. Orbán pápa azonban különös küldetést bíz rá: föl kell kutatnia egy száz éve rejtőzködő katar eretnek szektát. A gyülekezet búvóhelye felé közeledve Eymerich csapata mind több kiméraszerű lénybe botlik, és a barátságos francia vidékre egyszeriben sötét titkok homálya borul. Vajon hogyan maradhatott fenn ennyi időn át egy ilyen nyíltan tevékenykedő eretnek szekta, és mi módon csúfolhatja meg látványosan a Teremtést? A szálak kibogozása közben a történet igen messzire vezet, a náci emberkísérletektől kezdve a Ceauşescut megbuktató román forradalmon át a guatemalai nyomornegyedekig és a londoni skinheadek világáig. Az inkvizítor visszatér a díjnyertes Valerio Evangelisti új regényében. A szerző történelmi leckéje ismét annyi kalandot és meglepetést tartogat, hogy a legfásultabb olvasót is képes fölrázni, találgatásra bírni. Persze a végkifejletet úgysem lehet előre sejteni…',
+    },
+    {
+        szerzo: 'Vlagyimir Nyikolajevics Vasziljev',
+        cim: 'S.T.A.L.K.E.R. - Halálos zóna',
+        oldalszam: 312,
+        kiadasEve: 2014,
+        kep: 'ujgalaktika/kep_126.jpg',
+        olvasott: false,
+        tartalom:
+            'A csernobili atomkatasztrófa kiürített és lezárt területe az elszánt kincsvadászok paradicsoma. Ez a paradicsom azonban cseppet sem veszélytelen. A sugárzás ellen még viszonylag egyszerű védekezni, gyógyszerekkel és megfelelő öltözékkel. Ám a környéken egyre jobban elszaporodnak a különböző szörnyek és mutánsok, sőt anomáliák is megjelennek, ahol a földi fizika törvényei megszűnnek működni, s átadják helyüket valami érthetetlenebbnek és fenyegetőbbnek. A mutációkat vizsgáló Ivan Szivercev biológusnak egy helyi maffiózó visszautasíthatatlan megbízást ad: járjon végére annak, a baljós Zóna hatásai hogyan nyújtózhatnak immár a szigorúan őrzött terület határain túlra. Egy tapasztalt stalker, Kex, valamint annak zöldfülű segédje társaságában veszi fel a harcot az ismeretlennel. A Sztrugackij fivérek kultikus regénye mára két film és egy rendkívül sikeres komputerjáték-sorozat formájában is tovább él. Ez utóbbihoz íródott az a regényfolyam, amelyben az eredeti történetet átlényegítve Vlagyimir Vasziljev és későbbi szerzőtársai a Zóna grandiózus időtlenségét összekötik hétköznapi világunk kicsinyes, kíméletlen valóságával.',
+    },
+    {
+        szerzo: 'Glen David Brin',
+        cim: 'Existence I. - A létezés csapdája',
+        oldalszam: 448,
+        kiadasEve: 2014,
+        kep: 'ujgalaktika/kep_127.jpg',
+        olvasott: false,
+        tartalom:
+            'A 21. század közepének megbolydult világa folyamatos változások színtere. A rohamléptekkel fejlődő technika még nyugodt körülmények között is sokszor próbára teszi a hétköznapi ember toleranciáját, hát még most! Az ember által előidézett természeti-környezeti katasztrófák miatt népvándorlások indultak be; az oly sokszor megálmodott mesterséges intelligenciák nemcsak hogy megszülettek, de kiharcolták maguk számára az emberekével megegyező jogokat; nincsenek többé titkok, a nap 24 órájában mindenki online van, az internet viselhetővé vált, ha szembejön egy ember az utcán, máris mindent tudunk róla. Ebbe a kaleidoszkópszerű, futurisztikus kavargásba robban be a hír: egy űrbeli szemétszedő, az orbitális pályák takarítója talált valamit, egy tárgyat, mely nem természetes eredetű, ám nem is mi juttattuk fel oda. Vajon milyen üzenetet hordoz magában, és bármi legyen az, fölkészültünk-e a fogadására? David Brin többszörös Hugo-díjas író, futurológus, asztrofizikus. Mint mindig, ezúttal is páratlan tudományos felkészültségről tesz tanúbizonyságot, melyet azonban nem habozik a történet szolgálatába állítani, hogy az olvasó egy percre se érezze regényét száraz értekezésnek. Korunk legégetőbb kérdéseire keresi a választ, legfrissebb, monumentális művében nem csupán ismert világunk határain belül.',
+    },
+    {
+        szerzo: 'Glen David Brin',
+        cim: 'Existence II. - A létezés titka',
+        oldalszam: 320,
+        kiadasEve: 2014,
+        kep: 'ujgalaktika/kep_128.jpg',
+        olvasott: false,
+        tartalom:
+            'A 21. század közepének megbolydult világa folyamatos változások színtere. A rohamléptekkel fejlődő technika még nyugodt körülmények között is sokszor próbára teszi a hétköznapi ember toleranciáját, hát még most! Az ember által előidézett természeti-környezeti katasztrófák miatt népvándorlások indultak be; az oly sokszor megálmodott mesterséges intelligenciák nemcsak hogy megszülettek, de kiharcolták maguk számára az emberekével megegyező jogokat; nincsenek többé titkok, a nap 24 órájában mindenki online van, az internet viselhetővé vált, ha szembejön egy ember az utcán, máris mindent tudunk róla. Ebbe a kaleidoszkópszerű, futurisztikus kavargásba robban be a hír: egy űrbeli szemétszedő, az orbitális pályák takarítója talált valamit, egy tárgyat, mely nem természetes eredetű, ám nem is mi juttattuk fel oda. Vajon milyen üzenetet hordoz magában, és bármi legyen az, fölkészültünk-e a fogadására? David Brin többszörös Hugo-díjas író, futurológus, asztrofizikus. Mint mindig, ezúttal is páratlan tudományos felkészültségről tesz tanúbizonyságot, melyet azonban nem habozik a történet szolgálatába állítani, hogy az olvasó egy percre se érezze regényét száraz értekezésnek. Korunk legégetőbb kérdéseire keresi a választ, legfrissebb, monumentális művében nem csupán ismert világunk határain belül.',
+    },
+    {
+        szerzo: 'Marina Gyacsenko - Szergej Gyacsenko',
+        cim: 'Andrej és a Föld zarándokai',
+        oldalszam: 312,
+        kiadasEve: 2014,
+        kep: 'ujgalaktika/kep_129.jpg',
+        olvasott: false,
+        tartalom:
+            'A Krokodil becenévre hallgató Andrej Sztroganov huszonhét éves tolmács és fordító váratlanul a Galaktikus Migrációs Hivatalban találja magát, ahol közlik vele, hogy elfogadták kérelmét, kiemelték földi létéből, és a messzi Raa bolygóra kerül. Ám nem csak térben távolodik el otthonától: a Raa jelene ugyanis a földi jura korszakkal esik egybe. Andrejnek fogalma sincs, miért választotta a menekülést, mivel a tranzakcióért eddigi életének két utolsó évével kellett fizetnie, így nem tudhatja, mi történt vele ez idő alatt. Csak annyira emlékszik, hogy feleségétől elvált, és az asszony valahova külföldre távozott kisfiukkal együtt, és sejti, hogy a gyerekkel történt vagy történni fog valami rossz. Szeretne visszatérni, de a Földön ekkor még a dinoszauruszok sem jelentek meg. A Raa idilli, nagyon békés világ, természetes a környezet, és humánus a társadalom, mindenkiről gondoskodnak. Igaz, az itt élők két csoportra oszlanak. A gyerekeket születésüktől fogva felkészítik a nagy Próba letételére, ezt kamaszkorukban kell teljesíteniük. Akinek sikerül, teljes jogú polgár lesz, ura önmagának, részt vehet a döntésekben. Aki nem teljesíti a Próbát, függő helyzetbe kerül: mentort kell választania, aki rendelkezik sorsáról, de gondoskodik is róla. A bevándorlóknak szintén jogukban áll letenni a Próbát, de eddig senki nem vállalkozott rá. Krokodil úgy dönt, belevág…',
+    },
+    {
+        szerzo: 'Isaac Asimov',
+        cim: 'Azazel',
+        oldalszam: 244,
+        kiadasEve: 2014,
+        kep: 'ujgalaktika/kep_130.jpg',
+        olvasott: false,
+        tartalom:
+            'Két centiméter magas. Tűzvörös. És varázserejével bármely halandó ember életét pokollá teheti… természetesen csakis a legjobb szándékoktól vezérelve. George Bitternut, a különc nyelvész véletlenül bukkan rá az ősi megidéző szövegre, amely előszólítja ezt a rettentő hatalmaknak parancsoló, aprócska démont. A lény azonban sajnos semmi olyat nem hajlandó tenni, amiből George-nak személyes haszna származna - viszont hajlandó segíteni a barátain. Időnként egészen katasztrofális következményekkel. Ez az ördögien mulatságos, csalafinta novellafüzér Asimov új oldalával ismerteti meg hűséges olvasóit. Az SF nagymestere ezúttal a habkönnyű szórakoztatás mellett teszi le voksát, de a tőle megszokott rendszerező, csavaros észjárás minden történetben a felszínre bukkan.',
+    },
+    {
+        szerzo: 'Szergej Vasziljevics Lukjanyenko - Vitalij Markovics Kaplan',
+        cim: 'Más Őrség',
+        oldalszam: 224,
+        kiadasEve: 2014,
+        kep: 'ujgalaktika/kep_131.jpg',
+        olvasott: false,
+        tartalom:
+            'Vitya A fiú még nincs 15 éves, az Éjszakai Őrség iskolájába jár, de hirtelen kiemelik osztálytársai közül, hogy élete legnehezebb feladatát bízzák rá. De vajon felnőtt-e már hozzá?Dmitrij A mélyen vallásos matematikatanár egyszerre szembe kell nézzen tulajdon másféleségével. Összeegyeztethető-e hite a természetfölötti lények körülötte tobzódó, egyszerre varázslatos és veszedelmes világával? Aramis A Fénypárti kandúrőrség vezetője különös, „macskafölötti” hatalomra tesz szert, melynek segítségével érteni kezdi az emberek beszédét.Három nem mindennapi hős, három rendkívül súlyos döntés. A világ sorsa, a Fény és Setét erőinek kényes egyensúlya múlhat azon, hogy határoznak. Három rövidebb történet két szerző tollából, mely újabb színekkel tölti meg Szergej Lukjanyenko Őrség-univerzumának egyre gazdagodó palettáját. És a rajongók számára megkönnyíti a következő regény megjelenéséig tartó, kényszerű várakozást.',
+    },
+    {
+        szerzo: 'Joe William Haldeman',
+        cim: 'Örök béke',
+        oldalszam: 348,
+        kiadasEve: 2014,
+        kep: 'ujgalaktika/kep_132.jpg',
+        olvasott: false,
+        tartalom:
+            '2043-at írunk, tombol a Ngumi Háború. Az ellenség korlátozott nukleáris csapást mért Atlantára, és nekik is elpusztult két városuk. A harc azonban folyik tovább, és legfőképp távirányított, szinte sérthetetlen robotokkal, drónokkal vívják. Julian Class a harcmezőktől távol, egy számítógéphez csatlakoztatva szolgálja hazáját, de a rá nehezedő pszichikai nyomás elől így sincs menekvés. Mert hiába választják el a katonát kilométerek százai azoktól, akikre éppen lő, a kiontott vér mégis kitörölhetetlen nyomot hagy lelkiismeretén. Ekkor egy új tudományos áttörés egyszeriben mindent megkérdőjelez. Érdemes-e tovább harcolni kicsinyes, emberi érdekekért, ha a világegyetem egyetlen gombnyomásra megszűnhet létezni? Mások azonban másként teszik fel a kérdést: érdemes-e megőrizni a világegyetemet, ha semmi másra nem használjuk az élet csodáját, mint hogy minél nagyobb pusztítást vigyünk végbe? Joe Haldeman több mint húsz év után tért vissza az Örök háborúban először fölvetett gondolatokhoz, de ezúttal a valósághoz közelibb helyszínt és időt választott, hogy olvasói még húsbavágóbbnak érezzék a regény tétjét. Vállalkozása sikerét a kötet által elnyert Hugo-, Nebula- és John W. Campbell-díjak igazolják.',
+    },
+    {
+        szerzo: 'Raymundus Joannes de Kremer (Jean Ray)',
+        cim: 'Kárhozott istenek',
+        oldalszam: 226,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_133.jpg',
+        olvasott: false,
+        tartalom:
+            'Gent városának egy eldugott utcájában áll egy hatalmas, baljóslatú villa, amelyet a környékbeliek csak úgy emlegetnek: Malpertuis, a gonosz háza. Lakója különös vénember, aki a mendemondák szerint több száz éves, de immár közeledik életének végéhez. Ugyanazon mendemondák szerint a házba nem e világi hatalmak vannak bezárva, és elszabadulásukat csupán a vénember varázsereje gátolja. Quentin Moretus Cassave, az állítólagos varázsló azonban megírta végrendeletét, és most maga köré gyűjti családtagjait, hogy ismertesse velük annak tartalmát. Garantáltan nem mindenki fog örülni örökségének, sőt még hálát adhatnak az égnek, ha sikerül ép bőrrel elhagyniuk a hátborzongató villát. A Jean Ray álnéven alkotó Raymundus Joannes de Kremer a 20. századi flamand irodalom klasszikusa, aki H. P. Lovecraftot idéző fantasztikus történeteivel vált világhírűvé. Élete fő művéből, a Kárhozott istenekből film is készült, Orson Wellesszel a főszerepben.',
+    },
+    {
+        szerzo: 'Arthur Charles Clarke',
+        cim: '2001 - Űrodisszeia',
+        oldalszam: 264,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_134.jpg',
+        olvasott: false,
+        tartalom:
+            'Arthur C. Clarke a sci-fi irodalom és a tudományos ismeretterjesztés világhírű alakja. Ennek a műnek témájából - egy másik szerzővel együtt - először filmet írt, majd a film alapján regényt. A film is, a regény is óriási sikert aratott. Érthető okokból, mert Clarke könyve végtelen távlatokat nyit az emberi fantázia számára. Képtelenség-e, hogy a mi helyi világmindenségünk, a Tejút csillagait is benépesítik velünk egyenlő vagy nálunk különb lények? Képtelenség-e, hogy egy napon a csillagok közt összetalálkozunk velük? Ezt a kérdést teszi fel Clarke könyve előszavában, amely lebilincselően él egy ugyancsak általa megfogalmazott gondolattal: „A lehetséges határait csak egyetlen módon fedezhetjük fel, ha megkockáztatjuk, hogy kevéssel túl is haladunk rajta, a lehetetlenbe.”',
+    },
+    {
+        szerzo: 'James Lovegrove',
+        cim: 'Ré kora',
+        oldalszam: 316,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_135.jpg',
+        olvasott: false,
+        tartalom:
+            'Egy párhuzamos világban az istenek nemcsak hogy kézzelfoghatóan együtt élnek az emberekkel, de be is vonják őket hatalmi harcaikba. A panteonok közti nagy háborúságból az egyiptomi istenségek kerültek ki győztesen, így ők oszthatták fel egymás közt a Földet. Azóta vasszigorral uralkodnak az emberek fölött. David Westwynter, az Oziriszi Hegemónia brit ejtőernyős hadnagya egy balul sikerült katonai akció során bajtársaival együtt fogságba kerül. Kiszabadulása után a Semleges Egyiptom területére jut, ahol egy Fényhozóként emlegetett titokzatos, maszkos népvezér lázadást szervez az istenek elnyomó uralma ellen. David csatlakozik a felkelőkhöz, de vajon lehet-e esélye hétköznapi embereknek a földöntúli lények ellen? És vajon mit tervez Ré, az istenek háttérből irányító, kiismerhetetlen királya? Az angol szerző pörgős, izgalmas akcióregényt írt, amely ugyanakkor példázat is a család összetartó erejéről és a gazdagság elveket eltorzító, korrumpáló hatalmáról. Ihletői Alan Furst második világháborús kémregényei, valamint Neil Gaiman Sandmanje és Amerikai istenekje voltak.',
+    },
+    {
+        szerzo: 'Emmi Itäranta',
+        cim: 'A teamesternő könyve',
+        oldalszam: 256,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_136.jpg',
+        olvasott: false,
+        tartalom:
+            'Noria Kaitio tizenéves lány, és a mai Finnország területén él… csak éppen néhány száz év múlva. Az éghajlatváltozás és a globalizáció következményeként új népvándorlás zajlott le, a természeti katasztrófák pedig végérvényesen átrajzolták a Föld térképét. A nyersanyagok elfogyta utáni új világban a fejlett technika eszközei jórészt már feledésbe merültek, és a legdrágább kincs az édesvíz. A rendkívül vegyes népességű Skandináv Uniót könyörtelen katonai diktatúra uralja, mely szigorúan védelmezi az ismert vízlelőhelyeket. Ugyanakkor a lakosság csupán sótlanított tengervízzel olthatja szomját. Noriára édesapja két örökséget bíz: a kínai teamesterek - a víz őrzői - ősi tudományát, valamint egy senki más által nem ismert édesvízlelőhely titkát. E kettős felelősség nehéz döntések elé állítja a lányt: segítsen faluja szomjazó lakosságán, vagy őrizze tovább tiltott tudását? A helyzet megoldásában jó szolgálatot tehet egy, a múltból származó, rejtélyes tárgy… amennyiben sikerül a titkát megfejteni. A finn írónő hazájában pályázatnyertes első kötete rövid idő alatt példátlan népszerűségre tett szert, angol fordításban is megjelent, sőt rögtön jelölték a rangos Philip K. Dick- és Arthur C. Clarke-díjakra. Stílusát kritikusai Margaret Atwoodéhoz és Ursula K. Le Guinéhez hasonlítják.',
+    },
+    {
+        szerzo: 'Arkagyij Natanovics Sztrugackij - Borisz Natanovics Sztrugackij',
+        cim: 'Fogadó a Halott Alpinistához',
+        oldalszam: 210,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_137.jpg',
+        olvasott: false,
+        tartalom:
+            'Peter Glebski rendőrfelügyelő egy kellemesen eltöltött szabadság reményében érkezik az eldugott, hegyvidéki fogadóba. Minden jól is indul, amíg elő nem kerül az első halott… Azután a dolgok rohamosan rosszabbra fordulnak: lavina zárja el a fogyatkozó vendégseregletet a külvilágtól, a telefon is megsüketül, s a kikapcsolódásra váró nyomozó egyszeriben ott találja magát egy egyre rejtélyesebb gyilkossági ügy kellős közepén, csupa potenciális tettessel körülvéve. Ráadásul az eset megoldását az sem kimondottan segíti elő, hogy a nyomok egyike-másika látszólag világunk határain túlra vezet. A Sztrugackij fivérek ismét nem egy megszokott SF-et tesznek le elénk, hanem egy vérbeli bűnügyi történetet, amelyben persze semmi sem a várakozásoknak megfelelően alakul. Mert mit is várhatnánk egy olyan krimitől, amiben a halott nem halott, a gyanúsítottak egy része pedig talán nem is ember? Ez a kötet immár másodszor jelenik meg magyarul, mégis teljes joggal mondható első kiadásnak, hiszen új fordításban lát napvilágot, közel ötvenoldalnyi olyan szövegrésszel, amely mindeddig ismeretlen maradt a hazai olvasók előtt.',
+    },
+    {
+        szerzo: 'Jack McDevitt',
+        cim: 'Űrhajótöröttek',
+        oldalszam: 488,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_138.jpg',
+        olvasott: false,
+        tartalom:
+            'Egyszerű régészeti expedíciónak indult. A Maleiva III-ra érkezett tudóscsapat egy ősi civilizáció romjait akarta feltárni, majd eltűnni a helyszínről, mielőtt megérkezik Jerry Morgan. Hogy kicsoda Jerry Morgan? Egy kóbor gázóriás, ami eltéríthetetlenül tart a Maleiva III felé. E kikerülhetetlen végzetről kapta a bolygó másik nevét: Süllyesztő. Ami ugyanis két hét múlva itt van még, az atomjaira hullik szét a kataklizmában. De hát két hét az rengeteg idő, gondolták a régészek. Míg el nem kezdődtek a meghibásodások, a földrengések, és szembe nem kerültek a helyi élővilág veszedelmesebb egyedeivel. Priscilla Hutchins hiába remek pilóta, ebből a kutyaszorítóból talán még ő sem mentheti ki tudós utasait, sőt az ő ígéretes karrierje is idő előtt tragikus véget érhet. Jack McDevitt új sorozatának második kötete, az Emlékmű a csillagokban folytatása ugyanolyan lélegzetelállító izgalmakkal szolgál, mint az első rész, és megmutatja, egy női pilóta is lehet találékony és merész, nem csak a Han Solóké a galaxis.',
+    },
+    {
+        szerzo: 'Cory Efram Doctorow',
+        cim: 'Homeland',
+        oldalszam: 384,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_139.jpg',
+        olvasott: false,
+        tartalom:
+            'A tizenéves Marcus Yallow-t egy San Franciscó-i terrorakciót követően néhány barátjával együtt nyakon csípték a nemzetbiztonsági hatóságok, és csak nehezen ismerték be tévedésüket. A meghurcolt fiú a lázadó tini hekkerek élére állt, és harcot indított a megfigyelés önkényuralma ellen. Most, évekkel később Marcus egy változásokat ígérő politikus webmestereként dolgozik, biztos állásban Kalifornia gazdasági összeomlása után. Ám amikor felbukkan régi ismerőse, Masha, és kezébe nyom egy pendrive-ot, tele tűzforró információkkal, amelyek átrendezhetik az egész hatalmi struktúrát, Marcusnak döntenie kell: új életét és az anyagi biztonságot választja, vagy visszatér lázadó múltjához, és keresztes hadjáratba kezd az igazság oldalán? A Hugo-, valamint Nebula-díjakra jelölt és több más kitüntetést el is nyert Kis Testvér folytatásában a kanadai író és internet-guru ismét elsősorban az ifjúságot szólítja meg, de valójában minden olyan embert, aki aggódik amiatt, amerre a világunk ma tart.',
+    },
+    {
+        szerzo: 'Arthur Charles Clarke',
+        cim: '2001 elveszett világai',
+        oldalszam: 272,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_140.jpg',
+        olvasott: false,
+        tartalom:
+            'A 2001. Űrodisszeia történetét ma már mindenki ismeri, még azok is, akik különben nem SF-rajongók. Az ősember által feldobott csont, mely a levegőben pörögve egy űrhajónak adja át helyét, a Johann Strauss zenéjére keringőző űrállomás képe és az egykor LSD-tripként is reklámozott utazás a Csillagkapu világain át mind-mind ikonikus jelenetek a filmből, a regény pedig a lehengerlő vizuális élmény mellett is nyitva maradt számos kérdésre adott választ, ugyanakkor megőrizve művészi integritását, elrugaszkodva úgy a forgatókönyvtől, mint a kész mozitól. A történet azonban sem a papíron, sem a vásznon nem lehetett teljes. Menet közben búcsút kellett venni bizonyos részletektől, amelyek felborították volna a gondosan kitervelt dramaturgiát. Rendkívül izgalmas részletektől. Mi lett volna, ha távoli őseink szemtől szembe találkoznak az Elsőszülöttekkel? Hogyan alakult HAL táncoló robotemberből mindentudó szuperszámítógéppé? Honnan jöttek a lefagyasztott kutatók, hogyan kerültek be az expedícióba? És végül mi történt még David Bowmannel a Csillagkapun túl, mielőtt Csillaggyermekként visszatért volna a mi világunkba? Ebből a kötetből minden kiderül, és ráadásként elolvashatjuk a szerző forgatási naplóját a filmkészítés számára is különleges élményéről, a Stanley Kubrickkal folytatott közös munka kudarcairól és sikereiről. A 2001. Űrodisszeia ezzel az eddig önálló formában még kiadatlan kötettel válik igazán teljessé!',
+    },
+    {
+        szerzo: 'Vlagyimir Nyikolajevics Vasziljev',
+        cim: 'S.T.A.L.K.E.R. - A duplikátor gyermekei',
+        oldalszam: 328,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_141.jpg',
+        olvasott: false,
+        tartalom:
+            'Hat hónap telt el a Halálos Zóna eseményei óta. Pszichnek nyoma veszett, Iván Szivercev pedig, a biológusból lett, botcsinálta kettősügynök még mindig a tiltott területet járja. Nem ő döntött így, a főnöke terveit hajtja végre, de a tápláléklánc alján nem is tehetne mást. Amúgy jó dolga van, katonák védik minden veszélytől, csak egy tisztességes fürdő meg egy jó pofa sör hiányzik neki nagyon. A főnöknek a duplikátor kell, de az Pszichnél maradt. Szivercev elsődleges feladata az ő előkerítése. Csakhogy másik „főnöke" is mozgatja a szálakat: Pokatyilov, a maffiózó. És természetesen neki is a duplikátor a szíve vágya. Amikor Szivercev fölfogja, hogy két úr között csak a föld alá kerülhet, kétségbeesetten keresni kezdi a kiutat, úgy képletesen, mint szó szerinti értelemben. Azután Pszich ugyanolyan titokzatos módon, ahogy eltűnt, előkerül, és összevissza beszél valami felsőbbrendű lényről, aki a mutánsokat irányítja. És nem, ő nem a duplikátort akarja, hanem azokat, akik keresik. Nem feltétlenül élve. Vlagyimir Vasziljev újabb STALKER-regényében is pörögnek az események, az izgalmak és rejtélyek egyre halmozódnak, a Zóna pedig még mindig halálos. A sorozat rajongói még mélyebbre merülhetnek ebbe a titokzatos világba, amit egy áttekintő bevezető és a szöveget kísérő gazdag jegyzetanyag is segít.',
+    },
+    {
+        szerzo: 'Christian Charrière',
+        cim: 'Iscambe erdeje',
+        oldalszam: 336,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_142.jpg',
+        olvasott: false,
+        tartalom:
+            'A magasabb szintű emberi civilizáció megszűnt létezni. Európa jó részét sűrű erdő borítja. A vaskézzel kormányzott Marseille-ből útnak indul egy remete és tanítványa, mert a legendák szerint a járhatatlan sűrűség közepén ott vannak valahol egy Párizs nevű csodálatos helynek a romjai, melyek között minden kérdésükre megtalálhatják a választ. Aki azonban eddig be mert hatolni Iscambe erdejébe, annak az irdatlan fák zöldellő labirintusában megbomlott az elméje, vagy a rengeteget lakó különös fenevadak szaggatták szét testét. A két vándor mégis vállalja a veszélyeket, sőt segítőtársaik is akadnak útjukon. Azt viszont nem is sejtik, hogy nyomukban még egy vérszomjas ellenség jár: a marseille-i urak zsoldoshada, akiknek feladata, hogy bármi áron megakadályozzák az ősi tudás visszatértét kényelmes keretek közé szorított világukba. Charrière költői, pikareszk látomása sok méltatója szerint J. R. R. Tolkien, A Gyűrűk Ura szerzőjének stílusát idézi, és ahogy Tolkiennél a szöveg keletkezésének hátterében ott sejlik a fasizálódó Európa katasztrófájának rémképe, úgy az Iscambe erdeje is időszerűbb ma, mint valaha, reménysugár a bizonytalanság rengetegében eltévedt kontinens írástudói számára.',
+    },
+    {
+        szerzo: 'Valerio Evangelisti',
+        cim: 'Égj, inkvizítor!',
+        oldalszam: 238,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_143.jpg',
+        olvasott: false,
+        tartalom:
+            'Aragónia, a 14. század. A királyság főinkvizítorát, Nicolas Eymerichet Castres-ba rendelik, egy újabb rejtélyes eretnek szekta, a mascok fölszámolására. A véres szertartásaikkal hírhedtté vált eltévelyedettek ellen Eymerich drasztikus lépésre szánja el magát: tisztítótűzzel tünteti el még a nyomukat is e világból, akár ártatlanok élete árán. Amerikai Egyesült Államok, a 20. század. A Ku-Klux-Klán elvein nevelkedett őrült tudós, Lycurgus Pinks megtalálta a tökéletes ellenszert az ország fekete lakosságának gyarapodására: egy vírust, amely válogat! A kétfajta tisztítótűz lángjai a közeljövőben érnek össze, és csapnak legmagasabbra. Itt Pinks és az amerikai elnök a Fehér Házban keresnek menedéket egy világméretű katasztrófa elől. Csakhogy talán már nincs menekvés. Az Európa-díjas Valerio Evangelisti inkvizítora ismét az emberi lét és a hit fontos kérdéseivel szembesül, a történet két szála pedig szokás szerint a legkiszámíthatatlanabb és legmeglepőbb módon találkozik ebben a misztikus történelmi krimiket a tudományos-fantasztikummal vegyítő, mesteri regényben.',
+    },
+    {
+        szerzo: 'Ondřej Neff',
+        cim: 'Sötétség',
+        oldalszam: 448,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_144.jpg',
+        olvasott: false,
+        tartalom:
+            'Vajon mi történne világunkkal, ha egy természeti katasztrófa következtében az emberiség elveszítené legfőbb technikai szövetségesét a mindennapokban, az elektromos áramot? Ondřej Neff maró politikai szatírába oltott világvége-történetében pontosan ez a döbbenetes esemény következik be, és pillanatok alatt gyökeresen rendezi át társadalmunk alapvető hierarchiáját. A cseh szerző pedig mindezt sajátos, közép-kelet-európai szemüvegén keresztül mutatja be. E monumentális, hol groteszk, hol drámai freskó jeleneteiben egy új középkor nem feltétlenül kézzelfogható sötétsége tárul elénk.',
+    },
+    {
+        szerzo: 'John Kilian Houston Brunner',
+        cim: 'Zanzibár',
+        oldalszam: 528,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_145.jpg',
+        olvasott: false,
+        tartalom:
+            'A 20. század elején a statisztikusok azt mondták, a Föld akkori teljes népessége elférne a Wight-szigeten. 1968-ban már csak egy duplaakkora szárazulaton fért volna el mindenki, mondjuk Man szigetén. Mai, több mint 7 milliárd főt számláló emberiségünknek Zanzibár teljes területére lenne szüksége, és még akkor is vizes lenne néhányunk lába. A 2010-es évek túlnépesedett, társadalmi feszültségekkel teli világában két New York-i fiatalember keresi a helyét. Akaratukon kívül keverednek bele történelemformáló eseményekbe, melyek a bolygó elmaradottabb területeiről kiindulva alapjaiban fogják megrengetni a nemzetközi gazdaság és politika felépítményét, kihatva a Föld minden lakójának életére. És hogy a dolgok tovább bonyolódjanak, az egyik nagyvállalat megalkot egy öntudattal bíró szuperszámítógépet. John Brunner Hugo- és Brit SF-díjas, monumentális regénye hol kémtörténetre emlékeztet, hol John Dos Passos társadalmi panorámáit idézi, megelőlegezve William Gibson Neurománcát és még tucatnyi, később íródott SF-művet. Jóslatai a megjelenése óta eltelt évtizedek alatt bámulatos számban váltak valóra, az elharapózó iskolai erőszaktól és terrorakcióktól kezdve, Kína szuperhatalommá válásán és az európai országok unióba tömörülésén keresztül, egészen a biotechnológia előretöréséig és az egyneműek kapcsolatának széles körű elfogadásáig. Nem véletlenül válogatták be minden idők 100 legjobb SF-regénye közé.',
+    },
+    {
+        szerzo: 'Robert Charles Wilson',
+        cim: 'Darwinia',
+        oldalszam: 366,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_146.jpg',
+        olvasott: false,
+        tartalom:
+            '1912 márciusában a Föld történelme új irányt vett. Bekövetkezett a Csoda, és Európa addig ismert formájában megszűnt létezni. A helyén megjelent Darwinia, egy új kontinens tele ismeretlen növényekkel és állatokkal, elképzelhetetlen veszélyekkel és fantasztikus titkokkal. A környező vidékekről expedíciók indulnak a felderítésére, többek között a vallási fundamentalisták hatalmába került Amerikából is, mely újra el akarja vinni a civilizációt e friss Újvilág vadkeletére. Az expedícióba jelentkezik Guilford Law, a fiatal fényképész, aki gyermekkorában átélte a Csoda bekövetkeztét, és most különös álmok kísértik. Álmok, melyek mindenre magyarázatot adhatnak, talán még létezésünk alapkérdéseire is. A kanadai sztárszerző újabb regénye az izgalmakat halmozva gondolkodtat el világunk törékenységéről, valóságunk viszonylagos voltáról. A mű megjelenését követően elnyerte az Aurora-díjat, és a Hugo-jelöltek közé is beválogatták.',
+    },
+    {
+        szerzo: 'Vlagyimir Nyikolajevics Vasziljev',
+        cim: 'IdőŐrség',
+        oldalszam: 256,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_147.jpg',
+        olvasott: false,
+        tartalom:
+            'Dmitrij Svedov Setét Másféle két év pihenő után visszatér, és második szintű létére azonnal vezetői feladatot kap: menjen Kijevbe, és élessze újjá a felmorzsolódott Nappali Őrséget. Ám épphogy elkezdi a hivatal felállítását, rejtélyes gyilkosságok történnek, melyek különös ismertetőjegye, hogy az áldozat életenergiáját elszívták. A nyomozás első percétől kezdve egyre szövevényesebb helyzetekbe kerül bele, olyanokba, amelyeket még a Legfelső szintű mágusok sem képesek megmagyarázni, pláne megoldani. A szálak idegen mágusokhoz vezetnek, akik egy másik, ismeretlen szférában tevékenykednek, nincs nyomuk a Homályban. Mintha az időben ugrálnának. Svéd egyre inkább azt veszi észre, hogy nem ő irányít, a nyomozás vezeti őt. Folyamatosan döbben rá, hogy miközben olyan dolgokat old meg, amiket a legmagasabb rangúaknak sem sikerült, furcsa, háromoldalú meccset játszanak vele a Fénypártiak, a Setétek és az Inkvizíció. A Nappali Őrség társszerzője, a Káosz-Őrség írója továbbgondolta Szergej Lukjanyenko világát, izgalmas, új történettel bővítve a ciklust. Más szereplők, más helyszínek, de a hangulat a régi.',
+    },
+    {
+        szerzo: 'Robert Anson Heinlein',
+        cim: 'Kettős csillag',
+        oldalszam: 228,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_148.jpg',
+        olvasott: false,
+        tartalom:
+            'Lorenzo Smythe, a lecsúszott színész bárokban tengeti napjait, alkoholmámorba menekülve szakmai kudarcai elől. Aztán egyszer egy idegen meghívja egy italra, és mire észbe kap, egy űrhajón csücsül, úton a Mars felé. Megbízóitól megtudja, hogy élete legfontosabb szerepét szánják neki, de ha nem vigyáz, ez lesz az utolsó is. Egy, az ellenlábasai által elrabolt, vezető politikust kell helyettesítenie, és a tét nem kevesebb, mint háború vagy béke, méghozzá bolygóközi szinten! A Nagy Lorenzónak tehát össze kell szednie magát, mert ezúttal nem csupán a kritikusokat kell meggyőznie alakításával, hanem párthíveit és ellenségeit is, mert amennyiben kiderül a turpisság, aranyélete egyszeriben véget ér. Ha azonban elég hihetően játszik, könnyen egy merénylő célkeresztjében találhatja magát. Az SF nagymestere Hugo-díjas regényében maró politikai szatírát vegyített a tőle megszokott vérbeli tudományos-fantasztikumba, és a végeredmény egy olyan klasszikus lett, amelyet mára a szépirodalmi kánon is befogadott.',
+    },
+    {
+        szerzo: 'Robert James Sawyer',
+        cim: 'Halál a vörös bolygón',
+        oldalszam: 358,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_149.jpg',
+        olvasott: false,
+        tartalom:
+            'A nevem Lomax, Alex Lomax. Egyetlen helyi magánhekusként járom New Klondike aljas utcáit. Olyan ez, mint valami vadnyugati kisváros, akár a külsőségeket, akár az itt lakók erkölcseit nézzük. Negyven éve fedezték fel a vörös bolygón az első kövületeket, az adott lendületet a telepek fejlődésének. Otthon, a Földön minden végtelen számban másolható, előállítható. Ezért jöttek akkora divatba az idegen lények fosszíliái. Egyszeriben minden szerencsevadász útnak indult a Marsra, a gyors meggazdagodás reményében. Én csak a mindennapi betevőt akarom megkeresni - csalókat, rablókat és más gonosztevőket halászok ki a többé-kevésbé tisztességes telepesek soraiból. De amikor a nyakamba szakadt egy több évtizeddel ezelőtti gyilkossági ügy és egy napló, ami talán a történelem legnagyobb kövület-lelőhelyéhez vezethet el, rögtön tudtam, hogy egykettőre magam is céltáblává válok. Remélem, a végén nem a bolygó vörös homokja alól kerülnek elő az én csontjaim is. Kanada egyik legkelendőbb szerzője, a Hugo- és Nebula-díjas Robert J. Sawyer, akinek Flashforward - A jövő emlékei című regényéből tévésorozat is készült, ezúttal vérbeli noirt, hangulatos, kőkemény krimit írt. Hogy mi benne a rendkívüli? Természetesen a helyszín, a vörös bolygó veszélyes világa, amely gyilkosok segítsége nélkül is éppen elég halálos.',
+    },
+    {
+        szerzo: 'Jack McDevitt',
+        cim: 'Ősi romok',
+        oldalszam: 394,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_150.jpg',
+        olvasott: false,
+        tartalom:
+            'Az észak-dakotai farmer, Tom Lasker és fia ásás közben fura tárgyat talál. Amikor megpróbálják kiszabadítani a földből, kiderül, hogy jóval nagyobb, mint gondolták. Végül egy hajó kerül elő a mélyből, méghozzá egy futurisztikus jacht. Még csak hasonlót sem láttak soha ami nem is csoda, hiszen a környéken közel-távol semmi hajózható víz nincs. A jacht vadonatújnak tűnik, de vajon hogyan és mikor kerülhetett a föld alá? A vidéken legutóbb tízezer évvel ezelőtt hullámzott egy beltenger vize, ám ha azóta itt hevert volna a hajó, sokkal viharvertebbnek kellene lennie. A rejtély megoldásához egy újabb rejtély visz közelebb: a szomszédos sziú rezervátum területén előkerül egy hasonlóan futurisztikus anyagból készült építmény, amely mintha átjáró lenne más világokba. És benne ott egy kikötőhely, pontosan a jachthoz méretezve. A leletek hamarosan fölkeltik a hatóságok figyelmét is, s ádáz küzdelem kezdődik a rezervátum lakói és a nemzetbiztonsági szervek között a hirtelen értékesebbé vált földterületért. De vajon mit számít néhány négyzetkilométernyi sziklás hegyvidék, ha az emberi történelem legnagyobb felfedezése a tét? Az amerikai szerző Nebula-díjra jelölt regénye igazi nagyszabású tudományos-fantasztikus kaland, Heinlein, Clarke és Simak legjobbjait idézi. Ambiciózus és izgalmas, nem fél nagy kérdéseket feltenni és nem marad adós a nagy válaszokkal sem.',
+    },
+    {
+        szerzo: 'Martin Harry Greenberg',
+        cim: 'Az Alapítvány barátai',
+        oldalszam: 482,
+        kiadasEve: 2015,
+        kep: 'ujgalaktika/kep_151.jpg',
+        olvasott: false,
+        tartalom:
+            'Nem mindennapi kötetet nyújtunk most át olvasóinknak. A legnevesebb pályatársak tisztelegnek benne Isaac Asimov munkássága előtt. Méghozzá úgy, hogy mindannyian egy-egy novellát írtak a Mester valamelyik történetéhez kapcsolódva. Robert Silverberg például Az istenek is… című regényt gondolja tovább. Harry Turtledove az Alapítvány és Birodalom egy eddig homályban maradt momentumát meséli el. Mike Resnick Susan Calvinról ír. Pamela Sargent Elijah Baleyt idézi meg. Poul Anderson, Harry Harrison és Robert Sheckley a klasszikus robottörténetek sorához fűz újabbakat. Orson Scott Card elbeszélése Hari Seldonról és a Második Alapítvány létrehozataláról szól. Feltűnik továbbá a Fekete Özvegyek Klubja, több írás pedig egyenesen az ünnepelt szerző személyét helyezi fantasztikus környezetekbe. A rendkívül színes és szórakoztató kötetet Ray Bradbury előszava nyitja meg, és magának Isaac Asimovnak az utószava zárja.',
+    },
 ];
 
 export default ujGalaktikaKonyvek;

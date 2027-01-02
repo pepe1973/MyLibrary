@@ -6,6 +6,7 @@ import Egyedi from './pages/Egyedi';
 import Kozmosz from './pages/Kozmosz';
 import Ujgalaktika from './pages/Ujgalaktika';
 import Metropolis from './pages/Metropolis';
+import Osszes from './pages/Osszes';
 import './App.css';
 
 function App() {
@@ -18,6 +19,10 @@ function App() {
                         <Route
                             path="/"
                             element={<Home />}
+                        />
+                        <Route
+                            path="/osszes"
+                            element={<Osszes />}
                         />
                         <Route
                             path="/delfin01"

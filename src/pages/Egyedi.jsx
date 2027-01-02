@@ -7,13 +7,15 @@ import metropolisKonyvek from '../../public/js/metropolis.js';
 import './Egyedi.css';
 
 const Egyedi = () => {
+    let osszesKonyvek = delfinKonyvek01.concat(kozmoszKonyvek, ujGalaktikaKonyvek, metropolisKonyvek);
     const [konyv, setKony] = useState({});
     const { zsaner, index } = useParams();
     const navigate = useNavigate();
 
     useEffect(() => {
         let szamlalo = Number(index);
-        if (zsaner === 'delfin01') setKony(delfinKonyvek01[szamlalo]);
+        if (zsaner === 'osszes') setKony(osszesKonyvek[szamlalo]);
+        else if (zsaner === 'delfin01') setKony(delfinKonyvek01[szamlalo]);
         else if (zsaner === 'kozmosz') setKony(kozmoszKonyvek[szamlalo]);
         else if (zsaner === 'ujgalaktika') setKony(ujGalaktikaKonyvek[szamlalo]);
         else if (zsaner === 'metropolis') setKony(metropolisKonyvek[szamlalo]);
@@ -46,7 +48,7 @@ const Egyedi = () => {
             </p>
             {zsaner === 'metropolis' ? (
                 <p className="zsaner">
-                    <span className="kiemel">Zsáner</span>: {konyv.zsaner}
+                    <span className="kiemel">Sorozat</span>: {konyv.sorozat}
                 </p>
             ) : (
                 <></>

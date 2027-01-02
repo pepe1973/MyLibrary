@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import delfinKonyvek01 from '../../public/js/delfin01.js';
 import kozmoszKonyvek from '../../public/js/kozmosz.js';
 import ujGalaktikaKonyvek from '../../public/js/ujgalaktika.js';
@@ -21,7 +22,9 @@ const Home = () => {
                 <li>Metropolis Könyvek (2007-) =&gt; {metropolis} db</li>
             </ol>
             <hr />
-            <p>Összesen: {osszes} db</p>
+            <p>
+                <Link to="/osszes">Összes könyv</Link>: {osszes} db
+            </p>
         </div>
     );
 };

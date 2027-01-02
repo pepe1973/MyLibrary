@@ -10,4 +10,10 @@
             margin-bottom: 1em;
         }
     }
+
+    a {
+        color: var(--kek);
+        font-weight: bold;
+        text-decoration: none;
+    }
 }

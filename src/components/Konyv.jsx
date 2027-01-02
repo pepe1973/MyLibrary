@@ -29,7 +29,7 @@ const Konyv = ({ konyv, zsaner, szam }) => {
             </p>
             {zsaner === 'metropolis' ? (
                 <p className="zsaner">
-                    <span className="kiemel">Zsáner</span>: {konyv.zsaner}
+                    <span className="kiemel">Sorozat</span>: {konyv.sorozat}
                 </p>
             ) : (
                 <></>
